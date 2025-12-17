@@ -1,0 +1,14 @@
+#Mon Aug 26 12:12:40 BST 2024
+Rough_reflections=true
+BorderFog=true
+Glass_Tint=true
+EMISSIVE_TYPE=3
+POM_DEPTH=1.0
+SSS_TYPE=3
+Specular_Reflections=true
+POM=true
+THE_ORB=true
+Screen_Space_Reflections=true
+Sky_reflection=true
+Porosity=true
+indirect_effect=4

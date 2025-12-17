@@ -1,0 +1,16 @@
+#Mon Aug 26 12:12:43 BST 2024
+END_VolumetricSmoke=false
+pomShadowSamples=32
+cloudVolumeEnabled=false
+windIntensity=0.6
+pomEnabled=true
+motionblurToggle=false
+shadowVPSEnabled=true
+directionalLMEnabled=true
+resourcepackReflectionsEnabled=true
+pomDepth=1.0
+shadowMapResolution=3072
+cloudShadowsEnabled=false
+fogSmoothingEnabled=true
+pomSamples=128
+fogVolumeEnabled=false

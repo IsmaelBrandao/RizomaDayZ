@@ -1,0 +1,19 @@
+#Sat Oct 25 03:54:31 BRT 2025
+ssptEmissionMode=2
+pomShadowSamples=64
+cloudVolumeEnabled=false
+pomEnabled=true
+motionblurToggle=false
+shadowVPSEnabled=false
+directionalLMEnabled=true
+subsurfaceScatterMode=3
+resourcepackReflectionsEnabled=true
+pomDepth=1.0
+textureAoEnabled=true
+UseLightleakPrevention=true
+shadowMapResolution=1024
+shadowFilterIterations=9
+pomSamples=128
+cloudVolume1Enabled=false
+vertexAttributeFix=true
+fogVolumeEnabled=false

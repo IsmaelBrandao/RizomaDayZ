@@ -1,0 +1,15 @@
+#Sat Oct 25 01:00:55 BRT 2025
+ssptEmissionMode=2
+blocklightBaseTemp=4400
+pomEnabled=true
+motionblurToggle=false
+directionalLMEnabled=true
+indirectResReduction=1
+subsurfaceScatterMode=3
+pomDepthEnabled=true
+resourcepackReflectionsEnabled=true
+pomDepth=1.0
+textureAoEnabled=true
+UseLightleakPrevention=true
+pomSamples=128
+vertexAttributeFix=true
