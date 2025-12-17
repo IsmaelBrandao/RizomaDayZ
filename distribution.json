@@ -533,26 +533,6 @@
           }
         },
         {
-          "id": "dev.su5ed.sinytra:connectorextras:1.11.2+1.20.1@jar",
-          "name": "Connector Extras",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 182464,
-            "url": "https://ismaelbrandao.github.io/RizomaDayZ/servers/rizoma-dayz-1.20.1/forgemods/required/ConnectorExtras-1.11.2+1.20.1.jar",
-            "MD5": "6a79978270b2aa5ddc42c2be4f4d73a7"
-          }
-        },
-        {
-          "id": "generated.forgemod:continuity:3.0.0+1.20.1.forge@jar",
-          "name": "Continuity",
-          "type": "ForgeMod",
-          "artifact": {
-            "size": 1016666,
-            "url": "https://ismaelbrandao.github.io/RizomaDayZ/servers/rizoma-dayz-1.20.1/forgemods/required/continuity-3.0.0+1.20.1.forge.jar",
-            "MD5": "d14cdccb4b6c161d9846cc8cdf03068e"
-          }
-        },
-        {
           "id": "com.corosus.coroutil.loader:coroutil:1.20.1-1.3.7@jar",
           "name": "CoroUtil",
           "type": "ForgeMod",
@@ -1324,6 +1304,17 @@
             "url": "https://ismaelbrandao.github.io/RizomaDayZ/servers/rizoma-dayz-1.20.1/files/resourcepacks/Patrix_1.20_models.zip",
             "MD5": "5eac9e3053acaa41d3ac42467862994f",
             "path": "resourcepacks/Patrix_1.20_models.zip"
+          }
+        },
+        {
+          "id": "servers.dat",
+          "name": "servers.dat",
+          "type": "File",
+          "artifact": {
+            "size": 82,
+            "url": "https://ismaelbrandao.github.io/RizomaDayZ/servers/rizoma-dayz-1.20.1/files/servers.dat",
+            "MD5": "80df677865ec67db86459f04a99763df",
+            "path": "servers.dat"
           }
         },
         {
